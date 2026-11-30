@@ -7,10 +7,10 @@ for Experiments 1–9; each section below explains what that experiment added an
 
 | | |
 |---|---|
-| **Student** | _Your Name_ |
-| **Roll No.** | _Your Roll Number_ |
+| **Student** | Prateek Singh |
+| **Roll No.** | 12411082 |
 | **Course** | Enterprise Java (Lab) |
-| **Institute** | _Your Institute_ |
+| **Institute** | IIIT Sonepat |
 
 > Experiments 10 and 11 (deployment with Docker) are not part of this submission, as instructed.
 
